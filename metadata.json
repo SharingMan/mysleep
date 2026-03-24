@@ -1,0 +1,7 @@
+{
+  "name": "Dream Forest",
+  "description": "A bioluminescent sanctuary helping you cultivate healthy sleep habits through a gamified forest ecosystem.",
+  "requestFramePermissions": [
+    "vibration"
+  ]
+}
